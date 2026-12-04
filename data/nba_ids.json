@@ -158,6 +158,7 @@
 "augusja01": 200788,
 "austijo01": 76073,
 "austike01": 76074,
+"austiza01": 1643113,
 "avdijde01": 1630166,
 "aventan01": 138,
 "averywi01": 1895,
@@ -343,6 +344,7 @@
 "bishoga01": 76171,
 "bitadgo01": 1629048,
 "bitimon01": 1641931,
+"bittlna01": 1642927,
 "biyombi01": 202687,
 "bjeline01": 202357,
 "blabuw01": 76172,
@@ -1087,6 +1089,7 @@
 "dinwisp01": 203915,
 "dioguik01": 101113,
 "diopde01": 2205,
+"diopkh01": 1631215,
 "dischte01": 76577,
 "diutefr01": 76578,
 "divacvl01": 124,
@@ -4837,7 +4840,7 @@
 "Washington Wizards": 1610612764
 },
 "stats": {
-"from_rookie_list": 0,
+"from_rookie_list": 3,
 "matched_by_name_and_seasons": 4803,
 "no_match": 351,
 "matched_by_short_first_name": 47,

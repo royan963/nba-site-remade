@@ -1,1 +1,34 @@
-{"season": 2027, "source": "official", "games": 303.0, "in_progress": true}
+{
+ "season": 2027,
+ "source": "box_scores",
+ "in_progress": true,
+ "through": "2026-12-03",
+ "games": 325.0,
+ "official_games": 303.0,
+ "players": 490,
+ "teams": 30,
+ "estimated": [
+  "ws",
+  "ws_48",
+  "bpm",
+  "obpm",
+  "dbpm",
+  "vorp"
+ ],
+ "estimate_accuracy": {
+  "bpm": {
+   "mae_500_min": 0.4474,
+   "corr_500_min": 0.9839
+  },
+  "obpm": {
+   "mae_500_min": 0.3448,
+   "corr_500_min": 0.9881
+  },
+  "ws_48": {
+   "mae_500_min": 0.0061,
+   "corr_500_min": 0.9959
+  }
+ },
+ "estimate_tested_on": 2024,
+ "fingerprint": "2bac58a45c352a6eca6d4cf359bfbc7adf1f8562"
+}
