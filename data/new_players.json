@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-06",
+ "as_of": "2026-12-07",
  "players": [
   {
    "player_id": "udehjer01",
@@ -83,6 +83,35 @@
    "fta": 0,
    "ppg": 0.0,
    "rpg": 0.0,
+   "apg": 0.0,
+   "ws": null,
+   "vorp": null,
+   "all_star": 0
+  },
+  {
+   "player_id": "bilodty01",
+   "player": "Tyler Bilodeau",
+   "pos": "F",
+   "hof": false,
+   "ht_in_in": 80,
+   "wt": 230,
+   "seasons_played": 1,
+   "first_season": 2027,
+   "last_season": 2027,
+   "g": 1,
+   "pts": 3,
+   "trb": 2,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "fg": 1,
+   "fga": 2,
+   "x3p": 1,
+   "x3pa": 1,
+   "ft": 0,
+   "fta": 0,
+   "ppg": 3.0,
+   "rpg": 2.0,
    "apg": 0.0,
    "ws": null,
    "vorp": null,
@@ -184,6 +213,27 @@
   },
   {
    "season": 2027,
+   "player_id": "bilodty01",
+   "player": "Tyler Bilodeau",
+   "age": 22,
+   "team": "BRK",
+   "pos": "F",
+   "g": 1,
+   "gs": 0,
+   "mp": 5.3,
+   "pts": 3.0,
+   "trb": 2.0,
+   "ast": 0.0,
+   "stl": 0.0,
+   "blk": 0.0,
+   "fg_pct": 0.5,
+   "x3p_pct": 1.0,
+   "ft_pct": null,
+   "x3pa": 1.0,
+   "fta": 0.0
+  },
+  {
+   "season": 2027,
    "player_id": "austiza01",
    "player": "Zack Austin",
    "age": 25,
@@ -216,6 +266,10 @@
   "bittlna01": {
    "person_id": 1642927,
    "team": "TOR"
+  },
+  "bilodty01": {
+   "person_id": 1643548,
+   "team": "BRK"
   },
   "austiza01": {
    "person_id": 1643113,

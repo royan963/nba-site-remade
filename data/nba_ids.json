@@ -334,6 +334,7 @@
 "bielkdo01": 76164,
 "bigelbo01": 76165,
 "billuch01": 1497,
+"bilodty01": 1643548,
 "bingda01": 76166,
 "biniojo01": 76167,
 "birchkh01": 203920,
@@ -4841,7 +4842,7 @@
 "Washington Wizards": 1610612764
 },
 "stats": {
-"from_rookie_list": 4,
+"from_rookie_list": 5,
 "matched_by_name_and_seasons": 4803,
 "no_match": 351,
 "matched_by_short_first_name": 47,
