@@ -2,8 +2,8 @@
  "season": 2027,
  "source": "box_scores",
  "in_progress": true,
- "through": "2026-12-17",
- "games": 398.0,
+ "through": "2026-12-18",
+ "games": 410.0,
  "official_games": 303.0,
  "players": 499,
  "teams": 30,
@@ -30,5 +30,5 @@
   }
  },
  "estimate_tested_on": 2024,
- "fingerprint": "d935cb01996166c36b9fe680bd64423d29963094"
+ "fingerprint": "1b9f5a3ef3b997efb517bf9d4d14150bbd719621"
 }
