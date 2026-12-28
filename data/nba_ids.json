@@ -710,6 +710,7 @@
 "casspom01": 201956,
 "castlco01": 1630658,
 "castlst01": 1642264,
+"castrra01": 1643572,
 "catchha01": 76365,
 "catlesi01": 76367,
 "catlete01": 767,
@@ -4845,7 +4846,7 @@
 "Washington Wizards": 1610612764
 },
 "stats": {
-"from_rookie_list": 8,
+"from_rookie_list": 9,
 "matched_by_name_and_seasons": 4803,
 "no_match": 351,
 "matched_by_short_first_name": 47,
