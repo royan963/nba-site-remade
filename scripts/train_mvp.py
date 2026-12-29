@@ -140,14 +140,17 @@ PRE_LABELS = {'age': 'Age', 'share': 'MVP vote share last season', 'vorp': 'VORP
               'win_pct': 'Team win %', 'ws': 'Win Shares'}
 
 
+# early_stopping=False: with 10,000+ rows scikit-learn would otherwise hold out a random 10% to decide when to stop,
+# and which rows land in it depends on row order. Every daily update shifts that order, so the backtest and the
+# odds drifted from day to day (preseason top pick 27%-33%) with no new votes. A fixed number of rounds is repeatable.
 def model():
     return HistGradientBoostingRegressor(max_iter=300, learning_rate=0.05, max_leaf_nodes=15, min_samples_leaf=20,
-                                         l2_regularization=1.0, random_state=SEED)
+                                         l2_regularization=1.0, early_stopping=False, random_state=SEED)
 
 
 def pre_model():
     return HistGradientBoostingRegressor(max_iter=150, learning_rate=0.05, max_leaf_nodes=7, min_samples_leaf=40,
-                                         l2_regularization=2.0, random_state=SEED)
+                                         l2_regularization=2.0, early_stopping=False, random_state=SEED)
 
 
 def season_probabilities(pred: pd.Series, temperature: float) -> pd.Series:

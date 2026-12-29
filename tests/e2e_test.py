@@ -65,8 +65,8 @@ with sync_playwright() as p:
     open_page(page, '/players/jamesle01')
     page.wait_for_selector('#pc-headshot img, #pc-headshot .headshot-initials', timeout=20000)
     opts = page.locator('#pc-headshot-season option').all_inner_texts()
-    check(any('2015-16' in o and 'CLE' in o for o in opts) and not any(o.startswith('2008-09') for o in opts),
-          'headshot: season picker lists his team photos from 2014-15 on')
+    check(any('2015-16' in o and 'CLE' in o for o in opts) and not any(o.startswith(('2008-09', '2014-15')) for o in opts),
+          'headshot: season picker lists his team photos from 2015-16 on')
     page.select_option('#pc-headshot-season', '2016-CLE'); page.wait_for_timeout(2500)
     img = page.locator('#pc-headshot img')
     check((img.count() == 1 and '/1610612739/2015/' in (img.get_attribute('src') or '')) or img.count() == 0 and page.locator('#pc-headshot .headshot-initials').count() == 1

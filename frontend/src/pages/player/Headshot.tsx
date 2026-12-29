@@ -5,7 +5,7 @@ import type { PlayerHeadshots } from '../../api/types';
 const seasonName = (s: number) => `${s - 1}-${String(s).slice(2)}`;
 
 /**
- * The player's official NBA.com headshot, with a picker for his photo from a given season and team (2014-15 on).
+ * The player's official NBA.com headshot, with a picker for his photo from a given season and team (2015-16 on).
  * Images load straight from NBA.com. A season photo it doesn't have falls back to his latest photo, then to his initials.
  */
 export function Headshot({ playerId, name }: { playerId: string; name: string }) {

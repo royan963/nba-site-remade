@@ -78,8 +78,9 @@ def test_player_head_to_head(client):
 def test_current_season_games_know_their_franchises_and_team_names(client):
     """2026-27 has no team-season rows yet, so franchises and names carry over from the team's latest season."""
     h = get(client, '/api/v1/head-to-head/teams?a=Detroit Pistons&b=Boston Celtics')
-    first = h['recent'][0]
-    assert (first['season'], first['date']) == (2027, '2026-10-20') and (first['a_pts'], first['b_pts']) == (121, 113)
+    # the season opener; they meet again as the season goes on, so look it up rather than expect it to stay the most recent
+    first = next(g for g in h['recent'] if (g['season'], g['date']) == (2027, '2026-10-20'))
+    assert (first['a_pts'], first['b_pts']) == (121, 113)
     assert first['a_team'] == 'Detroit Pistons' and first['b_team'] == 'Boston Celtics' and first['a_home'] is True
 
 
