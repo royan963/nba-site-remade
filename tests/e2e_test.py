@@ -269,7 +269,8 @@ with sync_playwright() as p:
     check('view=year' in page.url and page.locator('.archetype-mini').count() == 0 and page.locator('.pie-slice').count() == 10, 'the by-year view is a pie of ten roles')
     rows = [float(t.replace('%', '')) for t in page.locator('.year-row-val').all_inner_texts()]
     check(len(rows) == 10 and abs(sum(rows) - 100) < 1.5, f'the pie\u2019s shares add up to 100% ({sum(rows):.1f})')
-    check(page.locator('.pie-season').text_content() == '2025-26', 'it starts on the latest season')
+    last = requests_json(f'{BASE}/api/v1/models/archetypes')['trend']['seasons'][-1]     # grows as the daily update adds a season
+    check(page.locator('.pie-season').text_content() == f'{last - 1}-{str(last)[2:]}', 'it starts on the latest season')
     page.locator('[data-testid="year-slider"]').fill('0'); page.wait_for_timeout(400)
     check(page.locator('.pie-season').text_content() == '1951-52', 'the slider moves it to the first season')
     first = page.locator('.year-row-val').all_inner_texts()
