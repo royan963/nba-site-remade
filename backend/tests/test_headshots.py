@@ -47,7 +47,7 @@ def test_headshots_endpoint(client):
     # NBA.com names folders by the season's first year: 2015-16 (season 2016 here) is folder 2015
     assert by[(2016, 'CLE')] == 'https://cdn.nba.com/headshots/nba/1610612739/2015/260x190/2544.png'
     assert by[(2020, 'LAL')] == 'https://cdn.nba.com/headshots/nba/1610612747/2019/260x190/2544.png'
-    assert min(x['season'] for x in r['seasons']) >= 2015                 # no season photos before 2014-15
+    assert min(x['season'] for x in r['seasons']) >= 2016                 # no season photos before 2015-16 (NBA.com has none for 2014-15)
     jordan = client.get('/api/v1/players/jordami01/headshots').json()
     assert jordan['seasons'] == [] and jordan['latest'].endswith('/latest/260x190/893.png')
     assert client.get('/api/v1/players/nobody00/headshots').status_code == 404

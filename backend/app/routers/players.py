@@ -100,10 +100,10 @@ def get_player(player_id: str, conn=Depends(get_conn)):
 
 
 HEADSHOT = 'https://cdn.nba.com/headshots/nba/{folder}/260x190/{nba_id}.png'
-FIRST_SEASON_PHOTOS = 2015          # NBA.com keeps a photo per team and season from 2014-15 on
+FIRST_SEASON_PHOTOS = 2016          # NBA.com keeps a photo per team and season from 2015-16 on (it has no 2014-15 folder)
 
 
-@router.get('/players/{player_id}/headshots', summary="Official NBA.com headshots: the latest, and one per team and season since 2014-15")
+@router.get('/players/{player_id}/headshots', summary="Official NBA.com headshots: the latest, and one per team and season since 2015-16")
 def headshots(player_id: str, response: Response, conn=Depends(get_conn)):
     """Image addresses only; the browser loads them from NBA.com. A season photo NBA.com doesn't have fails to load,
     and the page falls back to the latest one. Folders are named by the season's first year (2018 = 2018-19)."""

@@ -213,11 +213,14 @@ def test_play_in_and_cup_final_games_are_tagged_in_every_season_file():
         g = games(season)
         assert (g['kind'] == 'play_in').sum() == n, season
         assert g.loc[g['playoffs'], 'kind'].eq('playoffs').all() and g.loc[~g['playoffs'] & ~g['kind'].isin(['play_in', 'cup_final']), 'kind'].eq('regular').all()
-    finals = {2024: '202312090LAL', 2025: '202412170OKC', 2026: '202512160NYK'}
+    finals = {2024: '202312090LAL', 2025: '202412170OKC', 2026: '202512160NYK', 2027: '202612110BOS'}
     for season, ref in finals.items():
         g = games(season)
         assert g.loc[g['kind'] == 'cup_final', 'game_ref'].tolist() == [ref], season
-    assert (games(2027)['kind'] == 'regular').all()
+    # 2026-27 is still being added to daily: its Cup final (Celtics over Spurs, Dec 11) is tagged, and every other game is
+    # regular season unless it is a play-in or playoff game (none yet; this holds once April comes)
+    g = games(2027)
+    assert g.loc[g['playoffs'], 'kind'].eq('playoffs').all() and g.loc[~g['playoffs'] & ~g['kind'].isin(['play_in', 'cup_final']), 'kind'].eq('regular').all()
 
 
 def test_kind_of_a_game_comes_from_the_nba_game_id():
